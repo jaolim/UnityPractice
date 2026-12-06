@@ -8,14 +8,12 @@ public class PlayerController : MonoBehaviour
     [SerializeField] AudioClip _footstep;
     private Rigidbody2D _rb;
     float _nextFootstepAudio = 0f;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _rb = gameObject.GetComponent<Rigidbody2D>();
     //    _animator.Play("PlayerDeath"); //Death animation test
     }
 
-    // Update is called once per frame
     void Update()
     {
         HandlePlayerMovement();
