@@ -114,6 +114,7 @@ MonoBehaviour:
   _travelSpeed: 10
   _damage: 1
   _rb: {fileID: 596694566809469912}
+  _hitParticles: {fileID: 2965149257766690464, guid: 7cb0aa27d20a01c41a3a4bfd6f646291, type: 3}
 --- !u!1 &1274795463060297219
 GameObject:
   m_ObjectHideFlags: 0
