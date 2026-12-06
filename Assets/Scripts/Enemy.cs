@@ -2,16 +2,27 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
+    UnityEngine.AI.NavMeshAgent _agent;
+    GameObject _target;
     EntityHealth _entityHealth;
     [SerializeField] AudioClip _deathSound;
 
     void Awake()
     {
         _entityHealth = GetComponent<EntityHealth>();
+
+        _agent = GetComponent<UnityEngine.AI.NavMeshAgent>();
+        _agent.updateRotation = false;
     }
     void Start()
     {
+        _target = GameObject.FindGameObjectWithTag("Player");
         _entityHealth.OnDeath += DestroyEnemy;
+    }
+
+    void Update()
+    {
+        _agent.SetDestination(_target.transform.position);
     }
 
     void OnDisable()
