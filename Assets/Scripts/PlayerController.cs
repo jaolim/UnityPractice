@@ -5,7 +5,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float movementSpeed;
     [SerializeField] SpriteRenderer _characterBody;
     [SerializeField] private Animator _animator;
+    [SerializeField] AudioClip _footstep;
     private Rigidbody2D _rb;
+    float _nextFootstepAudio = 0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -34,5 +36,21 @@ public class PlayerController : MonoBehaviour
         bool flipSprite = movement.x < 0f;
         _characterBody.flipX = flipSprite;
 
+        if (characterIsWalking)
+        {
+            HandleWalkingSounds();
+        }
+
+    }
+
+    private void HandleWalkingSounds()
+    {
+        if(Time.time >= _nextFootstepAudio)
+        {
+            AudioManager.Instance.PlayAudio(_footstep, AudioManager.SoundType.SFX, 1f, false);
+
+            float audioFrequency = _animator.GetCurrentAnimatorClipInfo(0)[0].clip.length / 2f;
+            _nextFootstepAudio = Time.time + audioFrequency;
+        }
     }
 }
