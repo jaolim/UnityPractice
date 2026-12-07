@@ -34,4 +34,10 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 0f;
         _inGameUIManager.ShowGameOverPanel();
     }
+
+    public void Victory()
+    {
+        Time.timeScale = 0f;
+        _inGameUIManager.ShowVictoryPanel();
+    }
 }

@@ -3,6 +3,7 @@ using UnityEngine;
 public class InGameUIManager : MonoBehaviour
 {
     [SerializeField] CanvasGroup _gameOverPanelCG;
+    [SerializeField] CanvasGroup _victoryPanelCG;
     CanvasGroup _cg;
 
     private void Awake()
@@ -22,6 +23,13 @@ public class InGameUIManager : MonoBehaviour
         _gameOverPanelCG.alpha = 1;
         _gameOverPanelCG.interactable = true;
         _gameOverPanelCG.blocksRaycasts = true;
+    }
+
+    public void ShowVictoryPanel()
+    {
+        _victoryPanelCG.alpha = 1;
+        _victoryPanelCG.interactable = true;
+        _victoryPanelCG.blocksRaycasts = true;
     }
 
     public void ReturnToMainMenu()

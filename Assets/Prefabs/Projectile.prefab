@@ -111,8 +111,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc488b25984046746a9fa96b191ed957, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  _travelSpeed: 10
-  _damage: 1
+  _travelSpeed: 15
+  _damage: 5
   _rb: {fileID: 596694566809469912}
   _hitParticles: {fileID: 2965149257766690464, guid: 7cb0aa27d20a01c41a3a4bfd6f646291, type: 3}
   _enemyHitSound: {fileID: 8300000, guid: 0a2437399b6eebc4da4cd89a53727c14, type: 3}
