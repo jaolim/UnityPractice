@@ -68,7 +68,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.4
+  m_Radius: 0.45
 --- !u!114 &7332260307011073802
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82,7 +82,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   _dps: 3
-  _damageSound: {fileID: 0}
 --- !u!1 &1737840917978564484
 GameObject:
   m_ObjectHideFlags: 0
@@ -273,7 +272,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11622915247873f4f8eb64a74468621c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EntityHealth
-  _maxHealth: 10
+  _maxHealth: 15
   _currentHealth: 0
   _healthRegen: 0
 --- !u!195 &2175713220512789166
