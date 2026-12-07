@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5472406407512046630}
   - component: {fileID: 2810218441480493682}
   - component: {fileID: 7332260307011073802}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: DamageDealer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -93,7 +93,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3492259261838591274}
   - component: {fileID: 4647354503894730791}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: BasicEnemyVisuals
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -188,9 +188,9 @@ GameObject:
   - component: {fileID: 5429549545323585429}
   - component: {fileID: 2016903010424005693}
   - component: {fileID: 2175713220512789166}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Slime
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
