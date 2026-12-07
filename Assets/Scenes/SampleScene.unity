@@ -1048,6 +1048,7 @@ GameObject:
   - component: {fileID: 100214483}
   - component: {fileID: 100214482}
   - component: {fileID: 100214481}
+  - component: {fileID: 100214484}
   m_Layer: 5
   m_Name: Play
   m_TagString: Untagged
@@ -1169,6 +1170,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 100214479}
   m_CullTransparentMesh: 1
+--- !u!114 &100214484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100214479}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &100491444
 GameObject:
   m_ObjectHideFlags: 0
@@ -1296,6 +1314,7 @@ GameObject:
   - component: {fileID: 163893687}
   - component: {fileID: 163893686}
   - component: {fileID: 163893685}
+  - component: {fileID: 163893688}
   m_Layer: 5
   m_Name: Yes
   m_TagString: Untagged
@@ -1417,6 +1436,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 163893683}
   m_CullTransparentMesh: 1
+--- !u!114 &163893688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 163893683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &225961560
 GameObject:
   m_ObjectHideFlags: 0
@@ -15546,6 +15582,7 @@ GameObject:
   - component: {fileID: 472849828}
   - component: {fileID: 472849827}
   - component: {fileID: 472849826}
+  - component: {fileID: 472849829}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -15667,6 +15704,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 472849824}
   m_CullTransparentMesh: 1
+--- !u!114 &472849829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472849824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &476454181
 GameObject:
   m_ObjectHideFlags: 0
@@ -27647,6 +27701,7 @@ GameObject:
   - component: {fileID: 1442995220}
   - component: {fileID: 1442995219}
   - component: {fileID: 1442995218}
+  - component: {fileID: 1442995221}
   m_Layer: 5
   m_Name: Settings
   m_TagString: Untagged
@@ -27768,6 +27823,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1442995216}
   m_CullTransparentMesh: 1
+--- !u!114 &1442995221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1442995216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &1454029246
 GameObject:
   m_ObjectHideFlags: 0
@@ -28243,6 +28315,7 @@ GameObject:
   - component: {fileID: 1494534806}
   - component: {fileID: 1494534805}
   - component: {fileID: 1494534804}
+  - component: {fileID: 1494534807}
   m_Layer: 5
   m_Name: No
   m_TagString: Untagged
@@ -28364,6 +28437,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1494534802}
   m_CullTransparentMesh: 1
+--- !u!114 &1494534807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1494534802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &1505027540
 GameObject:
   m_ObjectHideFlags: 0
@@ -32734,6 +32824,7 @@ GameObject:
   - component: {fileID: 2026951972}
   - component: {fileID: 2026951971}
   - component: {fileID: 2026951970}
+  - component: {fileID: 2026951973}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -32855,6 +32946,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2026951968}
   m_CullTransparentMesh: 1
+--- !u!114 &2026951973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2026951968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c60c255851c32e438b0d2a5a40326f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffect
+  _hoverScaleIncrease: 1.1
+  _clickScaleIncrease: 1.3
+  _tweenEffectDuration: 0.1
+  _clickSound: {fileID: 8300000, guid: bb52d558a72078649b391832d3e7d983, type: 3}
+  _hoverSound: {fileID: 8300000, guid: 8fb1e699699baf943956bb681c1efae9, type: 3}
 --- !u!1 &2039665615
 GameObject:
   m_ObjectHideFlags: 0
