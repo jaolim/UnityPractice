@@ -5,6 +5,7 @@ public class MainMenuManager : MonoBehaviour
 {
     [SerializeField] CanvasGroup _mainMenuButtonsCG;
     [SerializeField] CanvasGroup _quitConfirmationCG;
+    [SerializeField] CanvasGroup _settingsMenuCG;
     CanvasGroup _mainMenuCG;
 
     void Awake()
@@ -60,4 +61,18 @@ public class MainMenuManager : MonoBehaviour
     {
         CanvasGroupSetState(_mainMenuCG, false);
     }
+
+    public void OpenSettingsMenu()
+    {
+        CanvasGroupSetState(_settingsMenuCG, true);
+        CanvasGroupSetState(_mainMenuButtonsCG, false);
+    }
+
+    public void CloseSettingsMenu()
+    {
+        CanvasGroupSetState(_mainMenuButtonsCG, true);
+        CanvasGroupSetState(_settingsMenuCG, false);
+    }
+
+
 }
